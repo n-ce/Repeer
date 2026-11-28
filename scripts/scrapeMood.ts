@@ -732,15 +732,6 @@ export function saveMoodData(result: ScrapeResult): void {
   const moodFile = resolve(moodsOutDir, `${mood}.json`);
   writeFileSync(moodFile, JSON.stringify(catalog, null, 2), "utf-8");
 
-  // If chill, mirror to public/data/chill.json
-  if (mood === "chill") {
-    writeFileSync(
-      resolve(outDir, "chill.json"),
-      JSON.stringify(catalog, null, 2),
-      "utf-8",
-    );
-  }
-
   // 3. Update moods index in public/data/moods.json
   const existingIndex = loadMoodsIndex();
   const meta: MoodMeta = {

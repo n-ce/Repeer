@@ -98,7 +98,6 @@ The pipeline outputs:
 - `public/data/tracks.json` — Global normalized dictionary of all harvested ATV tracks.
 - `public/data/moods/{slug}.json` — Per-mood catalogs with shelves, curated playlists, and ranked track references.
 - `public/data/moods.json` — Global mood index with metadata, shelf counts, and track counts.
-- `public/data/chill.json` — Direct fallback mirror for the Chill catalog.
 
 ---
 
