@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "chill",
+    "title": "Chill",
+    "thumbnailId": "CDt4RjHDGr0YiX6WxARTBFkdb9k9VsAIm88sJXZ7B3O1yMoS53kLS_dy8ZIKRrFRHHCB6OJePWU1GbY",
+    "shelfCount": 13,
+    "playlistCount": 203,
+    "trackCount": 2595
+  },
+  {
+    "slug": "focus",
+    "title": "Focus",
+    "thumbnailId": "9I45SYZAfTeR17ByV9i2yDpWhQ5DTWMCrW3Lei8vMIiZzeyUnf2zRFUDBob4TGwgUkXAAR_x1Xa8VA",
+    "shelfCount": 8,
+    "playlistCount": 120,
+    "trackCount": 1845
+  },
+  {
+    "slug": "commute",
+    "title": "Commute",
+    "thumbnailId": "TALQkjUiJF2lNPNzYAFFAvJfJPiLHtSHF2YbtXKLA84h-ZaN7X8scDed7OTAiFgKx6CZ4K2ZAZyqUUw",
+    "shelfCount": 11,
+    "playlistCount": 352,
+    "trackCount": 2593
+  },
+  {
+    "slug": "energize",
+    "title": "Energize",
+    "thumbnailId": "PiHeLTzGupMv0PkTI0dg-sstkzOx8yNkBOEfV67yP_sUkJtXLRk4JO8dwhz18rZAz9gHJSAGHeztsJ4",
+    "shelfCount": 12,
+    "playlistCount": 268,
+    "trackCount": 2947
+  },
+  {
+    "slug": "feel-good",
+    "title": "Feel good",
+    "thumbnailId": "Am3iIGzF5Dz-8e2nKJMQfn5TE_1aAT2wUOKHJJ2xzfSoS0LT4XV6pOZax_mKLc2HarHbqnm_VQ0sY9vF",
+    "shelfCount": 9,
+    "playlistCount": 194,
+    "trackCount": 2391
+  },
+  {
+    "slug": "gaming",
+    "title": "Gaming",
+    "thumbnailId": "QrISu_Bk4sR6MN_TUD2bbWO4ZyfdSFJVE8JPpCD4P9uCRmyQtE1e3HjxtwsiomjiR0idTKD7Wl6w9A",
+    "shelfCount": 3,
+    "playlistCount": 28,
+    "trackCount": 579
+  },
+  {
+    "slug": "hanukkah",
+    "title": "Hanukkah",
+    "thumbnailId": "4Fxb9PdYSQWMtopl7a5k1VO_Q9DVHGkGTeI9NXmZ4illzKra47s5zZ7TkdIKFOxJTuJXK0bPaNhqK7AG",
+    "shelfCount": 2,
+    "playlistCount": 6,
+    "trackCount": 0
+  },
+  {
+    "slug": "party",
+    "title": "Party",
+    "thumbnailId": "kHXGXRuL3_9v5rKBGrGX_-TY3HMrMvuTO1cHaD_dGZS04YFp1WxF8hXXmTwjXSv-FVxNlJE201hPoKI",
+    "shelfCount": 9,
+    "playlistCount": 112,
+    "trackCount": 1620
+  },
+  {
+    "slug": "romance",
+    "title": "Romance",
+    "thumbnailId": "HEdSa36FoDLbUaGWynkGzG_QFFElSh2RpOF4UOXgPwWTUkbqynoWw8W5trrQAnQM76PgryWuXYTLMgw",
+    "shelfCount": 7,
+    "playlistCount": 123,
+    "trackCount": 1655
+  },
+  {
+    "slug": "sad",
+    "title": "Sad",
+    "thumbnailId": "q4iCQuoHBeumL9s0LMTIiCMeYR2EdIlNp_YAKiKUjlehuF8-lRO-_PvCplt2TCvKQV3ECPQGZU_pmrQ",
+    "shelfCount": 3,
+    "playlistCount": 41,
+    "trackCount": 636
+  },
+  {
+    "slug": "sleep",
+    "title": "Sleep",
+    "thumbnailId": "SwyowKe-kDLokD2wEouPllJwjfKlG73podaFDHBzaEDeR0mu3mgp0x4iy7ouTDD0JuksjzG3ObZsfQ",
+    "shelfCount": 4,
+    "playlistCount": 49,
+    "trackCount": 758
+  },
+  {
+    "slug": "workout",
+    "title": "Workout",
+    "thumbnailId": "ugsYfFh0MWr_EITP7kg1K3PMeDx2HC_EkEqQzD7-ww31VEwGHJPuCXIdcxBAqJGc8z4o9Q9shyxQsA",
+    "shelfCount": 7,
+    "playlistCount": 112,
+    "trackCount": 1397
+  }
+]
