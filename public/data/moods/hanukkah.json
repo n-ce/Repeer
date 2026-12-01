@@ -2,7 +2,7 @@
   "moodSlug": "hanukkah",
   "moodTitle": "Hanukkah",
   "thumbnailId": "4Fxb9PdYSQWMtopl7a5k1VO_Q9DVHGkGTeI9NXmZ4illzKra47s5zZ7TkdIKFOxJTuJXK0bPaNhqK7AG",
-  "scrapedAt": "2026-11-30T07:15:15.108Z",
+  "scrapedAt": "2026-12-01T15:12:16.384Z",
   "shelves": [
     {
       "title": "Spotlight",
@@ -13,6 +13,11 @@
       "title": "Featured playlists",
       "playlistCount": 4,
       "songCount": 0
+    },
+    {
+      "title": "Community playlists",
+      "playlistCount": 0,
+      "songCount": 0
     }
   ],
   "playlists": [
@@ -20,7 +25,7 @@
       "playlistId": "RDCLAK5uy_nntrUaimxFaqQVOoEiJV5QrFkHTJfS0LY",
       "playlistTitle": "Happy Hanukkah",
       "thumbnailId": "4Fxb9PdYSQWMtopl7a5k1VO_Q9DVHGkGTeI9NXmZ4illzKra47s5zZ7TkdIKFOxJTuJXK0bPaNhqK7AG",
-      "subtitle": "Maccabeats, Barenaked Ladies, Peter, Paul & Mary, Klezmer Juice",
+      "subtitle": "Barenaked Ladies, Maccabeats, Peter, Paul & Mary, Klezmer Juice",
       "appearances": 1,
       "shelves": [
         "Spotlight"
@@ -36,7 +41,7 @@
       "playlistId": "RDCLAK5uy_lDcIbVKuJ8skb2ShoPPHFmX5BLJCaBCOc",
       "playlistTitle": "Jewish Music Classics",
       "thumbnailId": "VZQHig9zglL7ZuN3q_xPwtz1mCSrdCB1LAjT_W-harzScThEFEzCsNajw3pPN78-g09zadendBoSXg",
-      "subtitle": "John Williams, \"Fiddler On The Roof” Motion Picture Orchestra, Topol, The Barry Sisters",
+      "subtitle": "Topol, John Williams, \"Fiddler On The Roof” Motion Picture Orchestra, The Barry Sisters",
       "appearances": 1,
       "shelves": [
         "Spotlight"
@@ -52,7 +57,7 @@
       "playlistId": "RDCLAK5uy_lNHG14NBEbgUC21-ugUz-C_eUqj_jQPiw",
       "playlistTitle": "Hanukkah Instrumentals",
       "thumbnailId": "qoLyLb6YkdoXsG-MbA7uc4CZ9QqJubf36O4kmIkL9e44ndHf83Dinp3q2q9SZWMIVK2HPA1vP9zsAvMJ",
-      "subtitle": "Kenny G, Ken Elkinson, Robin Spielberg, Craig Taubman",
+      "subtitle": "Kenny G, Robin Spielberg, Craig Taubman, Jon Simon",
       "appearances": 1,
       "shelves": [
         "Featured playlists"
@@ -68,7 +73,7 @@
       "playlistId": "RDCLAK5uy_ne2dhLVHltwOTqj_NPZVTxhyH89S5C94Y",
       "playlistTitle": "Hanukkah Live Performances",
       "thumbnailId": "Av1L1lBrS4GnWNd6hnLOzKtlQKMT5Xjwrtl9HLeynmx9LXkIVIJQuSq4QqUZt7Z5A9Fnp7mGM18NGspP",
-      "subtitle": "The Klezmatics, Nefesh Mountain, Adam Sandler, Shalsheles",
+      "subtitle": "The Klezmatics, Nefesh Mountain, Adam Sandler, Peter, Paul & Mary",
       "appearances": 1,
       "shelves": [
         "Featured playlists"
@@ -84,7 +89,7 @@
       "playlistId": "RDCLAK5uy_n3869OGi7uy4zQ1Ug9NImwEvlHETZbrYA",
       "playlistTitle": "Hanukkah Rocks",
       "thumbnailId": "4pwSZ-OxYwY-odSCiVsapAeyhq79RmshyrGT0Oy1V9Sibz8_45dOj5UzhNcEKAlZuczCoe7U62wiV3U",
-      "subtitle": "Meshugga Beach Party, The LeeVees, Kurstin x Grohl, Erran Baron Cohen",
+      "subtitle": "Kurstin x Grohl, Meshugga Beach Party, The LeeVees, Erran Baron Cohen",
       "appearances": 1,
       "shelves": [
         "Featured playlists"
@@ -100,7 +105,7 @@
       "playlistId": "RDCLAK5uy_kk7K0gWjb5O3Z1JxGQ6lLrMM7spbVw_ak",
       "playlistTitle": "Family Hanukkah",
       "thumbnailId": "Qd-TEXW4kfre8MRikWC-akVav9izV3SbnXBPwIxKFrmv8r9uQF22LJcrPCjBF3WLlR_Xs89LbDOkaP0",
-      "subtitle": "The Klezmatics, Margie Rosenthal and Ilene Safyan, The Laurie Berkner Band",
+      "subtitle": "The Klezmatics, Don Cooper, Elissa Oppenheim Schreiner & Sunnie Miller",
       "appearances": 1,
       "shelves": [
         "Featured playlists"
