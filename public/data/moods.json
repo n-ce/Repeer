@@ -5,7 +5,7 @@
     "thumbnailId": "CDt4RjHDGr0YiX6WxARTBFkdb9k9VsAIm88sJXZ7B3O1yMoS53kLS_dy8ZIKRrFRHHCB6OJePWU1GbY",
     "shelfCount": 17,
     "playlistCount": 225,
-    "trackCount": 3919
+    "trackCount": 3818
   },
   {
     "slug": "christmas",
@@ -21,7 +21,7 @@
     "thumbnailId": "TALQkjUiJF2lNPNzYAFFAvJfJPiLHtSHF2YbtXKLA84h-ZaN7X8scDed7OTAiFgKx6CZ4K2ZAZyqUUw",
     "shelfCount": 12,
     "playlistCount": 343,
-    "trackCount": 2975
+    "trackCount": 2781
   },
   {
     "slug": "energize",
@@ -29,7 +29,7 @@
     "thumbnailId": "PiHeLTzGupMv0PkTI0dg-sstkzOx8yNkBOEfV67yP_sUkJtXLRk4JO8dwhz18rZAz9gHJSAGHeztsJ4",
     "shelfCount": 12,
     "playlistCount": 264,
-    "trackCount": 2885
+    "trackCount": 3135
   },
   {
     "slug": "feel-good",
@@ -37,7 +37,7 @@
     "thumbnailId": "Am3iIGzF5Dz-8e2nKJMQfn5TE_1aAT2wUOKHJJ2xzfSoS0LT4XV6pOZax_mKLc2HarHbqnm_VQ0sY9vF",
     "shelfCount": 8,
     "playlistCount": 195,
-    "trackCount": 2017
+    "trackCount": 1911
   },
   {
     "slug": "focus",
@@ -45,7 +45,7 @@
     "thumbnailId": "9I45SYZAfTeR17ByV9i2yDpWhQ5DTWMCrW3Lei8vMIiZzeyUnf2zRFUDBob4TGwgUkXAAR_x1Xa8VA",
     "shelfCount": 8,
     "playlistCount": 116,
-    "trackCount": 1618
+    "trackCount": 1718
   },
   {
     "slug": "gaming",
@@ -53,7 +53,7 @@
     "thumbnailId": "QrISu_Bk4sR6MN_TUD2bbWO4ZyfdSFJVE8JPpCD4P9uCRmyQtE1e3HjxtwsiomjiR0idTKD7Wl6w9A",
     "shelfCount": 3,
     "playlistCount": 28,
-    "trackCount": 610
+    "trackCount": 593
   },
   {
     "slug": "hanukkah",
@@ -69,7 +69,7 @@
     "thumbnailId": "lBYUwATos5blgDU6iOpTNFhAUhvYTErhhWEvUVnLqmz5VTUCXNQNeTTZxfpfuOHJOj1W7K-oIzk8uXg",
     "shelfCount": 16,
     "playlistCount": 155,
-    "trackCount": 3675
+    "trackCount": 3719
   },
   {
     "slug": "romance",
@@ -77,7 +77,7 @@
     "thumbnailId": "TijfthwmRUgth5WZjZ624Fj_-71GewvsIq_JvzEEhpyLurskmIrBylfue0-d0OUZAnDyvE6N4b4704T8",
     "shelfCount": 8,
     "playlistCount": 125,
-    "trackCount": 2050
+    "trackCount": 2038
   },
   {
     "slug": "sad",
@@ -85,7 +85,7 @@
     "thumbnailId": "QspiVTwnt2lr18sOeHI-IY8XlTJ3r_E_-l3Z7t6uByJ4AstBs_wPdeMIe8j4dZgst07tDjtxghTb3x8",
     "shelfCount": 3,
     "playlistCount": 40,
-    "trackCount": 684
+    "trackCount": 614
   },
   {
     "slug": "sleep",
@@ -93,7 +93,7 @@
     "thumbnailId": "SwyowKe-kDLokD2wEouPllJwjfKlG73podaFDHBzaEDeR0mu3mgp0x4iy7ouTDD0JuksjzG3ObZsfQ",
     "shelfCount": 4,
     "playlistCount": 47,
-    "trackCount": 757
+    "trackCount": 808
   },
   {
     "slug": "workout",
@@ -101,6 +101,6 @@
     "thumbnailId": "RrVuu6-b8X8qNlky5QlIvb69f0HF1MdSlU_7HrCMumJ93DEC5ZGE2gRGY0Rc68Uc9kW_rWgShRraio0",
     "shelfCount": 5,
     "playlistCount": 80,
-    "trackCount": 1170
+    "trackCount": 1266
   }
 ]
